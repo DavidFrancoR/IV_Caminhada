@@ -2,7 +2,7 @@
 // CONFIGURAÇÃO — cole aqui a URL do App da Web do Google Apps Script
 // (termina em /exec). Veja o passo a passo no LEIA-ME.
 // ============================================================
-const SCRIPT_URL = "COLE_AQUI_A_URL_DO_APPS_SCRIPT";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxoxZzQ-OI1ezX0vmb8I8RooOPEQG4PnIis_Jht_QOEBadaK-Ug-W1FLvqcaNFfzijBkw/exec";
 
 const INTRO = "Queremos saber o que você pensa sobre a Caminhada do Amor. A pesquisa é anônima, leva cerca de 2 minutos e não há respostas certas ou erradas.";
 
